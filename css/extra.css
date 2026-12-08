@@ -1,0 +1,8 @@
+/* small additions used by the inner pages */
+.bg-secondary\/40{background-color:color-mix(in oklab,var(--secondary) 40%,transparent)}
+.gap-x-5{column-gap:1.25rem}.gap-y-2{row-gap:.5rem}.h-fit{height:fit-content}
+.max-h-full{max-height:100%}.max-w-full{max-width:100%}.mb-8{margin-bottom:2rem}
+.space-y-12>*+*{margin-top:3rem}.z-\[300\]{z-index:300}
+.hero-shade{background:linear-gradient(to top,color-mix(in oklab,var(--ink) 90%,transparent),color-mix(in oklab,var(--ink) 50%,transparent),color-mix(in oklab,var(--ink) 30%,transparent))}
+@media(min-width:768px){.md\:py-32{padding-block:8rem}.md\:text-base{font-size:1rem;line-height:1.5rem}}
+@media(min-width:1024px){.lg\:grid-cols-\[1fr_22rem\]{grid-template-columns:1fr 22rem}.lg\:sticky{position:sticky}.lg\:top-24{top:6rem}}
